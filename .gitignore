@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+
+# Large generated data (rebuilt by `npm run gencode`; see scripts/fetch-gencode.py)
+data/gencode/raw/
+public/annotations/
+
+# Local tooling state
+.claude/
+.impeccable/review/
+.impeccable/decision-payload.json
+.impeccable/mocks/
+.impeccable/questions/

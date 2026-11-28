@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T09:28:27.700640Z",
+  "title": "Design System: RNA maps",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Indigo Ink",
+        "canonical": "#121c36",
+        "tonalRamp": [
+          "oklch(15% 0.03 265)",
+          "oklch(28% 0.06 265)",
+          "oklch(40% 0.09 265)",
+          "oklch(52% 0.1 265)",
+          "oklch(64% 0.09 265)",
+          "oklch(76% 0.07 265)",
+          "oklch(86% 0.04 265)",
+          "oklch(95% 0.015 265)"
+        ]
+      },
+      "cinnabar": {
+        "role": "secondary",
+        "displayName": "Cinnabar",
+        "canonical": "#b9382c",
+        "tonalRamp": [
+          "oklch(15% 0.03 30)",
+          "oklch(28% 0.06 30)",
+          "oklch(40% 0.09 30)",
+          "oklch(52% 0.1 30)",
+          "oklch(64% 0.09 30)",
+          "oklch(76% 0.07 30)",
+          "oklch(86% 0.04 30)",
+          "oklch(95% 0.015 30)"
+        ]
+      },
+      "azurite": {
+        "role": "secondary",
+        "displayName": "Azurite",
+        "canonical": "#2c5bbd",
+        "tonalRamp": [
+          "oklch(15% 0.03 262)",
+          "oklch(28% 0.06 262)",
+          "oklch(40% 0.09 262)",
+          "oklch(52% 0.1 262)",
+          "oklch(64% 0.09 262)",
+          "oklch(76% 0.07 262)",
+          "oklch(86% 0.04 262)",
+          "oklch(95% 0.015 262)"
+        ]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Ochre",
+        "canonical": "#d99a12",
+        "tonalRamp": [
+          "oklch(15% 0.03 80)",
+          "oklch(28% 0.06 80)",
+          "oklch(40% 0.09 80)",
+          "oklch(52% 0.1 80)",
+          "oklch(64% 0.09 80)",
+          "oklch(76% 0.07 80)",
+          "oklch(86% 0.04 80)",
+          "oklch(95% 0.015 80)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Mineral Ground",
+        "canonical": "#e5ebe9",
+        "tonalRamp": [
+          "oklch(15% 0.03 180)",
+          "oklch(28% 0.06 180)",
+          "oklch(40% 0.09 180)",
+          "oklch(52% 0.1 180)",
+          "oklch(64% 0.09 180)",
+          "oklch(76% 0.07 180)",
+          "oklch(86% 0.04 180)",
+          "oklch(95% 0.015 180)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Survey Sheet",
+        "canonical": "#f2f6f5",
+        "tonalRamp": [
+          "oklch(15% 0.03 180)",
+          "oklch(28% 0.06 180)",
+          "oklch(40% 0.09 180)",
+          "oklch(52% 0.1 180)",
+          "oklch(64% 0.09 180)",
+          "oklch(76% 0.07 180)",
+          "oklch(86% 0.04 180)",
+          "oklch(95% 0.015 180)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#3b4660",
+        "tonalRamp": [
+          "oklch(15% 0.03 265)",
+          "oklch(28% 0.06 265)",
+          "oklch(40% 0.09 265)",
+          "oklch(52% 0.1 265)",
+          "oklch(64% 0.09 265)",
+          "oklch(76% 0.07 265)",
+          "oklch(86% 0.04 265)",
+          "oklch(95% 0.015 265)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Graphite Rule",
+        "canonical": "#8f9ea4",
+        "tonalRamp": [
+          "oklch(15% 0.03 215)",
+          "oklch(28% 0.06 215)",
+          "oklch(40% 0.09 215)",
+          "oklch(52% 0.1 215)",
+          "oklch(64% 0.09 215)",
+          "oklch(76% 0.07 215)",
+          "oklch(86% 0.04 215)",
+          "oklch(95% 0.015 215)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing H1 only, clamp(3rem, 5.2vw, 4.6rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Landing section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Log-entry titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, tabular figures."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, nav, table heads, depth scale."
+      },
+      "ui": {
+        "displayName": "UI text",
+        "purpose": "0.95rem: log-entry facts, legend list, dataset table, source note."
+      },
+      "ui-small": {
+        "displayName": "UI small",
+        "purpose": "0.9rem: filter status and hint lines, coordinate preset buttons."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "0.85rem: file sizes, filter actions, hints, browser credit bar."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Exponential ease-out for button state and reveals (180ms; reveals 700-900ms)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "core-narrow",
+        "value": "880px"
+      },
+      {
+        "name": "jbrowse-toolbar",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Primary action; ink fill, cinnabar on hover.",
+      "html": "<button class=\"ds-btn-solid\">Open the genome browser <span class=\"ds-arrow\">&rarr;</span></button>",
+      "css": ".ds-btn-solid{display:inline-flex;align-items:center;gap:.6rem;min-height:3rem;padding:0 1.4rem;font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;background:#121c36;color:#e5ebe9;border:2px solid #121c36;border-radius:2px;cursor:pointer;transition:background-color 180ms,color 180ms,transform 180ms}.ds-btn-solid:hover{background:#b9382c;border-color:#b9382c}.ds-btn-solid:active{transform:translateY(1px)}.ds-btn-solid:focus-visible{outline:2px solid #121c36;outline-offset:3px}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action; ruled outline that fills with ink on hover.",
+      "html": "<button class=\"ds-btn-line\">Browse datasets</button>",
+      "css": ".ds-btn-line{display:inline-flex;align-items:center;min-height:3rem;padding:0 1.4rem;font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;background:transparent;color:#121c36;border:2px solid #121c36;border-radius:2px;cursor:pointer;transition:background-color 180ms,color 180ms}.ds-btn-line:hover{background:#121c36;color:#e5ebe9}.ds-btn-line:focus-visible{outline:2px solid #121c36;outline-offset:3px}"
+    },
+    {
+      "name": "Nav Link",
+      "kind": "nav",
+      "refersTo": "nav-link-active",
+      "description": "Header links; active page is an ink chip.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-a\" href=\"#\">Datasets</a><a class=\"ds-nav-a ds-on\" href=\"#\">Genome browser</a></nav>",
+      "css": ".ds-nav{display:flex;gap:8px;padding:0 16px;height:52px;align-items:center;background:#e5ebe9;border-bottom:2px solid #121c36}.ds-nav-a{font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;line-height:1;padding:4px 12px;color:#121c36;text-decoration:none}.ds-nav-a:hover{background:rgba(18,28,54,.1)}.ds-nav-a.ds-on{background:#121c36;color:#e5ebe9}.ds-nav-a:focus-visible{outline:2px solid #121c36;outline-offset:3px}"
+    },
+    {
+      "name": "Log Entry",
+      "kind": "card",
+      "refersTo": "log-entry",
+      "description": "Time-point card logged beside its horizon: h2 title, note, per-hour facts, swatches, link; mobile-only hour figure.",
+      "html": "<article class=\"ds-log\"><div class=\"ds-top\"><h2>Three days</h2><span class=\"ds-hr\">72 h</span></div><p>24 h after the previous sample.</p><p class=\"ds-facts\">1.2 GB of signal. RNA-seq runs 1 and 2.</p><a href=\"#\">Open at 72 h &rarr;</a></article>",
+      "css": ".ds-log{background:#f2f6f5;border:1.5px solid #121c36;border-radius:2px;padding:1.25rem 1.4rem 1.3rem;max-width:30rem;color:#121c36;font-family:'Sofia Sans',system-ui,sans-serif}.ds-log h2{font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:2.1rem;line-height:.92;text-transform:uppercase;margin:0}.ds-log p{margin:.5rem 0 0;color:#3b4660}.ds-log a{display:inline-block;margin-top:1rem;font-weight:600;color:#121c36}.ds-top{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}.ds-hr{font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:1.875rem;letter-spacing:.025em;line-height:1}.ds-log .ds-facts{font-size:.95rem;margin-top:1rem;color:#121c36}.ds-hr{white-space:nowrap;flex-shrink:0}"
+    },
+    {
+      "name": "Strata Swatches",
+      "kind": "chip",
+      "refersTo": "strata",
+      "description": "Assay legend: pigment tint with its hatch.",
+      "html": "<span class=\"ds-sw ds-diag\" style=\"--c:#2c5bbd\"></span><span class=\"ds-sw ds-dots\" style=\"--c:#98381a\"></span><span class=\"ds-sw ds-cross\" style=\"--c:#188a58\"></span>",
+      "css": ".ds-sw{display:inline-block;width:20px;height:20px;margin-right:6px;border:1px solid #121c36;background-color:color-mix(in oklab,var(--c) 24%,#f2f6f5)}.ds-diag{background-image:repeating-linear-gradient(45deg,var(--c) 0 1.5px,transparent 1.5px 7px)}.ds-dots{background-image:radial-gradient(var(--c) 1.4px,transparent 1.7px);background-size:7px 7px}.ds-cross{background-image:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 8px),repeating-linear-gradient(-45deg,var(--c) 0 1px,transparent 1px 8px)}"
+    },
+    {
+      "name": "Core Column",
+      "kind": "custom",
+      "refersTo": "core",
+      "description": "Hatched depth column with horizon, hour plate and cinnabar cursor.",
+      "html": "<div class=\"ds-core\"><div class=\"ds-l ds-diag\" style=\"--c:#2c5bbd\"></div><div class=\"ds-l ds-dots\" style=\"--c:#d99a12\"></div><div class=\"ds-l ds-cross\" style=\"--c:#188a58\"></div><span class=\"ds-cur\"><b>24 h</b></span></div>",
+      "css": ".ds-core{position:relative;width:128px;height:220px;display:flex;flex-direction:column;border-inline:2px solid #121c36;margin-left:60px}.ds-l{flex:1;border-bottom:1px solid rgba(18,28,54,.35);background-color:color-mix(in oklab,var(--c) 24%,#f2f6f5)}.ds-diag{background-image:repeating-linear-gradient(45deg,var(--c) 0 1.5px,transparent 1.5px 7px)}.ds-dots{background-image:radial-gradient(var(--c) 1.4px,transparent 1.7px);background-size:7px 7px}.ds-cross{background-image:repeating-linear-gradient(45deg,var(--c) 0 1px,transparent 1px 8px),repeating-linear-gradient(-45deg,var(--c) 0 1px,transparent 1px 8px)}.ds-cur{position:absolute;left:-30px;right:-30px;top:96px;border-top:2px solid #b9382c}.ds-cur b{position:absolute;right:calc(100% + 8px);top:-.75em;padding:0 6px;background:#e5ebe9;color:#b9382c;font-family:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.05em}"
+    },
+    {
+      "name": "Browser Credit Bar",
+      "kind": "custom",
+      "description": "Slim attribution bar under the JBrowse view.",
+      "html": "<p class=\"ds-credit\">Data: CRG, public-docs.crg.es. Independent viewer.</p>",
+      "css": ".ds-credit{margin:0;border-top:2px solid #121c36;background:#f2f6f5;padding:.375rem 1rem;font-family:'Sofia Sans',system-ui,sans-serif;font-size:.85rem;color:#3b4660}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Core Log",
+    "overview": "The system is a geological survey sheet. Time is depth: 168 hours are a single drilled core, read top to bottom, with each time point a horizon. A cool mineral ground carries deep indigo ink, fine survey rules, and strata drawn as lithology hatching in saturated mineral pigments. Condensed gothic survey lettering names things; a humanist sans explains them; tabular figures keep hours and counts aligned.\n\nDensity is calm and scientific. Surfaces are flat, ruled and boxed in ink, never glossy or glowing. The landing page performs the world fully; datasets and the genome browser reuse the same ink, rules, strata and lettering as a quieter working sheet.",
+    "keyCharacteristics": [
+      "Cool off-white ground, indigo-black ink, one hot cinnabar for action and position.",
+      "Every assay is a pigment plus a hatch, so meaning never rides on color alone.",
+      "Uppercase condensed lettering for titles, nav, buttons and table heads; sentence-case sans for prose.",
+      "Flat, ruled, 2px-cornered boxes; no shadows.",
+      "Light only."
+    ],
+    "rules": [
+      {
+        "name": "The Pigment Is Data Rule",
+        "body": "Strata pigments mark assays only. They are not decoration, buttons or backgrounds for chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Hot Mark Rule",
+        "body": "Cinnabar is the only chrome accent: hover on a solid action and the depth cursor. Everything else is ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Small Steps Rule",
+        "body": "Below Body there are exactly three prose steps (0.95, 0.9, 0.85rem) in Sofia Sans, used only on the working sheets and inside cards; never add a new in-between size, and never set them in the condensed face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Depth Rule",
+        "body": "Hours, counts and sizes use tabular figures (set on body), so columns of numbers align like a log.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled, Not Lifted Rule",
+        "body": "Separate things with an ink line or a tone step, never a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pair every pigment with its hatch so assays survive without color.",
+      "Do write hours as `N h` or `H000` ids in tabular figures.",
+      "Do keep chrome in ink on Ground/Sheet, with Cinnabar for the one live mark.",
+      "Do keep prose in Soft Ink on Ground or Sheet and honor reduced motion."
+    ],
+    "donts": [
+      "Don't add shadows, gradients or glow; the sheet is flat.",
+      "Don't round past 2px or add pill shapes.",
+      "Don't use strata pigments as interface decoration.",
+      "Don't arrange the landing as a hero-over-feature-cards portal or add helix imagery.",
+      "Don't invent citations, authors or claims; data are credited to CRG."
+    ]
+  }
+}
