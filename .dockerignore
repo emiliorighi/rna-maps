@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+.next
+out
+data/gencode/raw
+public/annotations
+.claude
+.impeccable
+*.md
+!README.md

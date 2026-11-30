@@ -14,7 +14,7 @@ npm run gencode    # downloads + md5-checks + sorts/bgzips/tabix-indexes GENCODE
 npm run dev        # http://localhost:3100
 ```
 
-## Deploy (GitHub Pages)
+## Deploy (GitHub Pages, optional)
 
 `.github/workflows/pages.yml` builds a static export (`GITHUB_PAGES=true` -> `output: 'export'`, served under `/<repo>`)
 and publishes it on every push to `main`. The workflow fetches and indexes GENCODE itself (too large to commit) and caches it.
@@ -23,6 +23,21 @@ and publishes it on every push to `main`. The workflow fetches and indexes GENCO
 sends no CORS headers, so without a proxy the signal tracks fail to load (genes, filters and the datasets page still work).
 Deploy `worker/bw-proxy.js` (Cloudflare Workers, free tier) and set the repository variable `BW_PROXY_URL` to its URL
 (Settings > Secrets and variables > Actions > Variables), then re-run the workflow. Alternatively ask CRG to enable CORS.
+
+## Deploy (Docker, genome.crg.{eu,es,cat}/rna-maps)
+
+`Dockerfile` builds a static export served by nginx under `/rna-maps` (GENCODE v24/v50 baked in at build time).
+`docker-compose.yml` runs it behind Traefik on the external `monstre` network. `.github/workflows/docker-image.yml` pushes the image to GHCR on every
+push to `main`; update the host with `docker compose pull && docker compose up -d`.
+
+bigWigs are read through nginx at `/rna-maps/api/bw/` (`deploy/nginx.conf`), which forwards to public-docs.crg.es. The browser
+sees a same-origin request, so CRG needs no CORS headers. The proxy is read-only, limited to `/rguigo/Data/`, and passes
+`Range`/`206` through. Build settings: `STATIC_EXPORT=true BASE_PATH=/rna-maps NEXT_PUBLIC_BW_BASE=/rna-maps/api/bw`.
+
+```bash
+docker build -t rna-maps .            # ~5 min the first time (downloads + indexes GENCODE)
+docker run --rm -p 8080:80 rna-maps   # http://localhost:8080/rna-maps/
+```
 
 ## Layout
 

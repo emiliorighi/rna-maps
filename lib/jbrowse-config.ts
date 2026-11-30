@@ -38,6 +38,8 @@ const trackColor = (e: Entry) => ASSAY_BY_ID[assayOf(e as never)].color
 
 /** JBrowse needs absolute URLs; bigWigs go through the same-origin /bw proxy (see next.config.mjs). */
 export function buildTracks(origin: string) {
+  // NEXT_PUBLIC_BW_BASE may be absolute (external proxy) or site-relative (e.g. /rna-maps/api/bw behind nginx).
+  const bwBase = BW_BASE ? (BW_BASE.startsWith('/') ? origin + BW_BASE : BW_BASE) : `${origin}${BASE_PATH}/bw`
   const geneTracks = GENCODE_RELEASES.map((v) => ({
     type: 'FeatureTrack',
     trackId: `gencode-v${v}`,
@@ -59,7 +61,7 @@ export function buildTracks(origin: string) {
         : `${e.assay} · ${e.timepoint} · rep${e.replicate}`,
     assemblyNames: [ASSEMBLY_NAME],
     category: e.kind === 'rnaseq' ? ['RNA-seq', `${e.strand} strand`] : ['ChIP-seq', e.assay],
-    adapter: { type: 'BigWigAdapter', uri: BW_BASE ? `${BW_BASE}${e.path}` : `${origin}${BASE_PATH}/bw${e.path}` },
+    adapter: { type: 'BigWigAdapter', uri: `${bwBase}${e.path}` },
     displays: [
       {
         type: 'LinearWiggleDisplay',
