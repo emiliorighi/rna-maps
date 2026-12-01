@@ -8,16 +8,17 @@ colors:
   ink-soft: "#3b4660"
   rule: "#8f9ea4"
   cinnabar: "#b9382c"
-  azurite: "#2c5bbd"
   ochre: "#d99a12"
-  sienna: "#98381a"
-  burnt-orange: "#cc6420"
-  malachite: "#188a58"
-  sage: "#6aae7c"
-  teal: "#17808e"
-  violet: "#6652ad"
-  slate: "#444a55"
-  rose: "#b84f78"
+  rna-seq: "#000000"
+  h3k4me3: "#D199B9"
+  h3k4me2: "#A67C00"
+  h3k4me1: "#E5AB00"
+  h3k27ac: "#630039"
+  h3k9ac: "#AF4D85"
+  h3k36me3: "#7FBC41"
+  h3k27me3: "#1D2976"
+  h3k9me3: "#A7ADD4"
+  h4k20me1: "#4C7027"
 typography:
   display:
     fontFamily: "Sofia Sans Extra Condensed, Arial Narrow, sans-serif"
@@ -125,8 +126,8 @@ Mineral ground, indigo ink, and a strata set of pigments reserved for data.
 - **Indigo Ink** (#121c36): text, rules, borders, solid buttons, the active nav chip, selection and focus outlines, the H000 marker, the JBrowse primary.
 
 ### Secondary
-- **Cinnabar** (#b9382c): the single live accent. Solid-button hover, the depth cursor and its readout. Also the RNA-seq minus pigment.
-- **Azurite** (#2c5bbd) and **Ochre** (#d99a12) are exposed as theme colors and are strata pigments first (RNA-seq plus; H3K4me1). Ochre is also the JBrowse quaternary.
+- **Cinnabar** (#b9382c): the single live accent. Solid-button hover, the depth cursor and its readout. Never a data pigment.
+- **Ochre** (#d99a12): only the JBrowse quaternary theme color; not a strata pigment.
 
 ### Neutral
 - **Cool Mineral Ground** (#e5ebe9): page, header and label-plate background.
@@ -135,7 +136,9 @@ Mineral ground, indigo ink, and a strata set of pigments reserved for data.
 - **Graphite Rule** (#8f9ea4): scrollbar and quiet dividers.
 
 ### Strata (data pigments, from `lib/assays.ts`)
-RNA-seq plus Azurite, RNA-seq minus Cinnabar, H3K4me3 Sienna (#98381a), H3K4me2 Burnt Orange (#cc6420), H3K4me1 Ochre, H3K27ac Malachite (#188a58), H3K9ac Sage (#6aae7c), H3K36me3 Teal (#17808e), H3K27me3 Violet (#6652ad), H3K9me3 Slate (#444a55), H4K20me1 Rose (#b84f78). Warm is promoter/enhancer, green-teal is transcribed, cool and dark is repressive.
+The palette is the lab's own, set for the paper, and is the same in the JBrowse tracks, the filter swatches and the landing core. RNA-seq plus and minus are both black (#000000) and are told apart by hatch direction. H3K4me3 #D199B9, H3K4me2 #A67C00, H3K4me1 #E5AB00, H3K27ac #630039, H3K9ac #AF4D85, H3K36me3 #7FBC41, H3K27me3 #1D2976, H3K9me3 #A7ADD4, H4K20me1 #4C7027. Do not change these without the authors: they must match the figures.
+
+In the genome browser the minus-strand RNA-seq tracks are drawn inverted (hanging below the baseline, opposite to plus); the files store positive values.
 
 ### Named Rules
 **The Pigment Is Data Rule.** Strata pigments mark assays only. They are not decoration, buttons or backgrounds for chrome.

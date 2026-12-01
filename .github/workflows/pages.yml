@@ -1,8 +1,7 @@
 name: Deploy to GitHub Pages
 
+# Manual only: the production site is the Docker image. bigWig tracks cannot load on Pages (no proxy there).
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -19,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITHUB_PAGES: 'true'
-      # Optional repo variable: URL of a CORS-enabled bigWig proxy (see worker/bw-proxy.js).
+      # Optional repo variable: URL of a CORS-enabled bigWig proxy (the tracks do not load without one).
       NEXT_PUBLIC_BW_BASE: ${{ vars.BW_PROXY_URL }}
     steps:
       - uses: actions/checkout@v4

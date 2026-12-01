@@ -152,7 +152,7 @@ export function Filters({ state, onChange, onGoto, total, capped }: Props) {
               </button>
             ))}
           </div>
-          <p className="mt-2 text-[0.85rem] text-ink-soft">Or type coordinates, such as chr11:47,354,860-47,409,369, in the browser’s search box.</p>
+          <p className="mt-2 text-[0.85rem] text-ink-soft">Or type coordinates, such as chr12:7,469,417-7,503,911, in the browser’s search box.</p>
         </Group>
       </div>
 

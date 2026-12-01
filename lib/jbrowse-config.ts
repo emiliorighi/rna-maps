@@ -8,10 +8,8 @@ export const ASSEMBLY_NAME = 'GRCh38'
 // v24 is the release used in the paper; v50 is the latest release (as of Nov 2026).
 export const GENCODE_RELEASES = [24, 50] as const
 
-// Where the view opens (SPI1/PU.1, a master regulator of the B-cell -> macrophage switch).
-export const DEFAULT_LOCATION = 'chr11:47,330,000..47,430,000'
-
-export const GENE_TRACK_IDS = GENCODE_RELEASES.map((v) => `gencode-v${v}`)
+// Where the view opens (CD163, a macrophage marker switched on during the B-cell -> macrophage conversion).
+export const DEFAULT_LOCATION = 'chr12:7,469,417..7,503,911'
 
 /** Track id of one signal file, matching the manifest ids. */
 export const signalTrackId = (assay: string, timepoint: string, replicate: number) => `${assay}_${timepoint}_rep${replicate}`
@@ -66,6 +64,8 @@ export function buildTracks(origin: string) {
       {
         type: 'LinearWiggleDisplay',
         displayId: `${e.id}-LinearWiggleDisplay`,
+        // Minus-strand bigWigs store positive values; draw them hanging down, mirroring the plus strand.
+        ...(e.kind === 'rnaseq' && e.strand === 'minus' ? { inverted: true } : {}),
         renderers: { XYPlotRenderer: { type: 'XYPlotRenderer', color: trackColor(e) } },
       },
     ],

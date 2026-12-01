@@ -7,9 +7,6 @@ const basePath = process.env.BASE_PATH ?? (isPages ? `/${process.env.GITHUB_REPO
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   devIndicators: false,
-  typescript: {
-    ignoreBuildErrors: true,
-  },
   images: {
     unoptimized: true,
   },

@@ -14,15 +14,11 @@ npm run gencode    # downloads + md5-checks + sorts/bgzips/tabix-indexes GENCODE
 npm run dev        # http://localhost:3100
 ```
 
-## Deploy (GitHub Pages, optional)
+## Deploy (GitHub Pages, optional demo)
 
-`.github/workflows/pages.yml` builds a static export (`GITHUB_PAGES=true` -> `output: 'export'`, served under `/<repo>`)
-and publishes it on every push to `main`. The workflow fetches and indexes GENCODE itself (too large to commit) and caches it.
-
-**bigWig tracks need a CORS proxy on static hosting.** `next.config.mjs` rewrites cannot run on Pages, and the CRG server
-sends no CORS headers, so without a proxy the signal tracks fail to load (genes, filters and the datasets page still work).
-Deploy `worker/bw-proxy.js` (Cloudflare Workers, free tier) and set the repository variable `BW_PROXY_URL` to its URL
-(Settings > Secrets and variables > Actions > Variables), then re-run the workflow. Alternatively ask CRG to enable CORS.
+`.github/workflows/pages.yml` is **manual** (Actions > Run workflow). It builds a static export (`GITHUB_PAGES=true`, served under
+`/<repo>`) and publishes it. **bigWig tracks do not load there**: Pages cannot proxy and the CRG server sends no CORS headers
+(genes, filters and the datasets page still work). Production is the Docker image below.
 
 ## Deploy (Docker, genome.crg.{eu,es,cat}/rna-maps)
 

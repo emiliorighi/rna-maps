@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Sofia_Sans, Sofia_Sans_Extra_Condensed } from 'next/font/google'
 import { SiteHeader } from '@/components/site-header'
@@ -25,7 +24,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <SiteHeader />
         {children}
-        {!!process.env.VERCEL && <Analytics />}
       </body>
     </html>
   )
