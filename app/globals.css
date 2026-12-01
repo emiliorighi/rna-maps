@@ -181,3 +181,11 @@ a { text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
 @media (max-width: 640px) {
   .jb-wrap button:has(> svg[data-testid^='Arrow']) { display: none; }
 }
+
+/* JBrowse's root Paper is overflow:hidden and as tall as all its tracks, which makes it the (never scrolling)
+   scroll container that "Pin track" sticks to. `clip` does not create a scroll container, so pinned tracks stick
+   to .jb-wrap, the element that actually scrolls. */
+.jb-wrap .MuiScopedCssBaseline-root > .MuiPaper-root { overflow: clip; }
+/* The pinned block reserves 17px (the scale bar) above it, which only makes sense when the view header is sticky.
+   It is not in a single-view session, so pin flush to the top instead of letting tracks show through the gap. */
+.jb-wrap .MuiPaper-elevation6 { top: 0 !important; }
